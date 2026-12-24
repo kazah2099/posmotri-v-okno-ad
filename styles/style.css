@@ -175,6 +175,7 @@ ol {
 }
 
 .content__list-container {
+  position: relative;
   display: flex;
   flex-direction: column;
   width: 399px;
@@ -235,4 +236,62 @@ ol {
   height: 103px;
   object-fit: cover;
   object-position: center;
+}
+
+.search-form__pseudo-checkbox {
+  width: 15px;
+  height: 15px;
+  border: 1px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.search-form__checkbox:checked + .search-form__pseudo-checkbox::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background-color: #fff;
+}
+
+.search-form__label:hover {
+  text-decoration: underline;
+}
+
+.search-form__checkbox:focus-visible + .search-form__pseudo-checkbox {
+  outline: 1px solid #fff;
+  outline-offset: 2px;
+}
+
+.search-form__label:active .search-form__pseudo-checkbox {
+  background-color: #fff;
+}
+
+.search-form__label:active {
+  text-decoration: none;
+}
+
+
+.search-form__textfield:focus,
+.search-form__textfield:focus-visible {
+  outline: 1px solid #fff;
+}
+
+
+.search-form__submit-button:hover {
+  cursor: pointer;
+  text-decoration: underline;
+  background-color: rgb(255 255 255 / 60%);
+}
+
+
+.content__card-link:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 1px;
+}
+
+.content__card-link_current {
+  border: 1px solid #fff;
+  pointer-events: none;
 }
