@@ -9,6 +9,8 @@ html {
 }
 
 .page {
+  display: flex;
+  align-items: center;
   inline-size: 1200px;
   block-size: 100%;
   margin: auto;
@@ -51,6 +53,7 @@ ol {
 }
 .content {
   display: flex;
+  align-items: flex-end;
   gap: 30px;
   width: 1140px;
   margin: 133px auto;
